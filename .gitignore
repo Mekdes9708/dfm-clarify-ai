@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+*.log
+*.zip
+private_data/
+uploads/
+outputs/
+# NEVER commit participant data, program questionnaires, or source audits.
